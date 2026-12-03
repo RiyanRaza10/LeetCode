@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/RiyanRaza10/LeetCode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3903-smallest-stable-index-i](https://github.com/RiyanRaza10/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/RiyanRaza10/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/RiyanRaza10/LeetCode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [4103-remove-elements-by-type-and-color](https://github.com/RiyanRaza10/LeetCode/tree/master/4103-remove-elements-by-type-and-color) |
 ## Hash Table
 |  |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/RiyanRaza10/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/RiyanRaza10/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/RiyanRaza10/LeetCode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/RiyanRaza10/LeetCode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -588,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/RiyanRaza10/LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/RiyanRaza10/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3834-merge-adjacent-equal-elements](https://github.com/RiyanRaza10/LeetCode/tree/master/3834-merge-adjacent-equal-elements) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/RiyanRaza10/LeetCode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Stack
 |  |
 | ------- |

@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/RiyanRaza10/LeetCode/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3903-smallest-stable-index-i](https://github.com/RiyanRaza10/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/RiyanRaza10/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3979-maximum-valid-pair-sum](https://github.com/RiyanRaza10/LeetCode/tree/master/3979-maximum-valid-pair-sum) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/RiyanRaza10/LeetCode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [4103-remove-elements-by-type-and-color](https://github.com/RiyanRaza10/LeetCode/tree/master/4103-remove-elements-by-type-and-color) |
 ## Hash Table
@@ -928,6 +929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/RiyanRaza10/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3799-word-squares-ii](https://github.com/RiyanRaza10/LeetCode/tree/master/3799-word-squares-ii) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/RiyanRaza10/LeetCode/tree/master/3955-valid-binary-strings-with-cost-limit) |
+| [3979-maximum-valid-pair-sum](https://github.com/RiyanRaza10/LeetCode/tree/master/3979-maximum-valid-pair-sum) |
 ## Number Theory
 |  |
 | ------- |

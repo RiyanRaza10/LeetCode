@@ -1,62 +1,48 @@
 class Solution {
     public String decodeString(String s) {
-        Stack<String> st = new Stack<>();
-        StringBuilder res = new StringBuilder();
+        Stack<String> st = new Stack();
+        StringBuilder curr = new StringBuilder();
         int num = 0;
 
-        for(int i=0 ; i<s.length() ; i++){
-            char ch = s.charAt(i);
-
+        for(char ch : s.toCharArray()){
             if(ch == '['){
-                if(res.length() != 0) st.push(res.toString()); // Push curr String
-                if(num != 0) st.push(num+""); // push freq if any
-                st.push("[");
+                if(curr.length() != 0) st.push(curr.toString());
+                if(num != 0) st.push(num+"");
 
-                // re-initialise
-                res = new StringBuilder();
+                curr = new StringBuilder();
                 num = 0;
+                st.push("[");
             }
-
             else if(ch == ']'){
-                st.pop(); // Remove open for curr
+                st.pop(); // Remove open for current level
 
-                // Solve to the left
                 while(!st.isEmpty() && !st.peek().equals("[")){
-                    
-                    // If prev pushed is frequency / integer
                     if(Character.isDigit(st.peek().charAt(0))){
-                        int freq = Integer.parseInt(st.pop()); // freq to repeat
-                        String curr = res.toString(); // curr string
-                        res = new StringBuilder(); // Reinitialise
+                        int freq = Integer.parseInt(st.pop());
 
-                        for(int fr=0 ; fr<freq ; fr++) res.append(curr); // Update res
+                        String prev = curr.toString();
+                        curr = new StringBuilder();
+
+                        for(int i=0 ; i<freq ; i++) curr.append(prev);
                     }
-
-                    // If prev pushed was string
                     else{
-                        String curr = res.toString();
-                        String prev = st.pop();
-                        res = new StringBuilder(prev);
-                        res.append(curr);
+                        String prev = curr.toString();
+                        curr = new StringBuilder(st.pop());
+                        curr.append(prev);
                     }
                 }
             }
-
-            // digit
             else if(Character.isDigit(ch)){
-                if(res.length() != 0){ // push and re-initialise
-                    st.push(res.toString());
-                    res = new StringBuilder();
-                }
+                if(curr.length() != 0) st.push(curr.toString());
+                curr = new StringBuilder();
+
                 num = num*10 + (ch - '0');
             }
-
-            // letter
-            else {
-                res.append(ch);
+            else{
+                curr.append(ch);
             }
         }
 
-        return res.toString();
+        return curr.toString();
     }
 }

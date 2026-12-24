@@ -465,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/RiyanRaza10/LeetCode/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/RiyanRaza10/LeetCode/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/RiyanRaza10/LeetCode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/RiyanRaza10/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/RiyanRaza10/LeetCode/tree/master/0326-power-of-three) |
 | [0384-shuffle-an-array](https://github.com/RiyanRaza10/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0445-add-two-numbers-ii](https://github.com/RiyanRaza10/LeetCode/tree/master/0445-add-two-numbers-ii) |
@@ -1357,4 +1358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/RiyanRaza10/LeetCode/tree/master/0384-shuffle-an-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RiyanRaza10/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

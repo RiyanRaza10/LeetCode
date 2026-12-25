@@ -15,11 +15,13 @@
  */
 class FindElements {
     TreeNode globalRoot;
-    
+    HashSet<Integer> set = new HashSet<>();
+
     void dfs(TreeNode root){
         if(root == null) return;
 
         int x = root.val;
+        set.add(root.val);
         if(root.left != null){
             root.left.val = 2*x + 1;
             dfs(root.left);
@@ -37,21 +39,21 @@ class FindElements {
     }
     
     public boolean find(int target) {
-        return findDfs(globalRoot , target);
+        return set.contains(target);
     }
 
-    boolean findDfs(TreeNode root , int target){
-        if(root == null) return false;
+    // boolean findDfs(TreeNode root , int target){
+    //     if(root == null) return false;
 
-        if(root.val == target) return true;
-        boolean left = findDfs(root.left , target);
-        boolean right = findDfs(root.right , target);
+    //     if(root.val == target) return true;
+    //     boolean left = findDfs(root.left , target);
+    //     boolean right = findDfs(root.right , target);
 
-        if(left || right) return true;
-        if(!left && !right) return false;
+    //     if(left || right) return true;
+    //     if(!left && !right) return false;
 
-        return true;
-    }
+    //     return true;
+    // }
 }
 
 /**

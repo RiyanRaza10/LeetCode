@@ -1408,4 +1408,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/RiyanRaza10/LeetCode/tree/master/0127-word-ladder) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/RiyanRaza10/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->

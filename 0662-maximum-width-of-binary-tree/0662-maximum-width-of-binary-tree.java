@@ -14,39 +14,33 @@
  * }
  */
 
-class Pair{
-    TreeNode node;
-    int pos;
-    Pair(TreeNode node , int pos){
-        this.node = node;
-        this.pos = pos;
-    }
-}
-
 class Solution {
     public int widthOfBinaryTree(TreeNode root) {
         int maxWidth = 1;
 
-        Queue<Pair> q = new ArrayDeque<>();
-        q.offer(new Pair(root , 1));
+        Queue<TreeNode> q = new ArrayDeque<>();
+        Queue<Integer> posQ = new ArrayDeque<>(); // To store position of each node in its own level
+        q.offer(root);
+        posQ.add(1);
 
         while(!q.isEmpty()){
             int currLvlSize = q.size();
             List<Integer> list = new ArrayList<>();
 
             while(currLvlSize-- > 0){
-                Pair p = q.poll();
-                TreeNode curr = p.node;
-                int pos = p.pos;
+                TreeNode curr = q.poll();
+                int pos = posQ.poll();
 
                 if(curr.left != null){
                     int newLeftPos = 2*(pos-1) + 1; // Predicted position of this node in a complete tree
-                    q.offer(new Pair(curr.left , newLeftPos));
+                    q.offer(curr.left);
+                    posQ.offer(newLeftPos);
                     list.add(newLeftPos);
                 }
                 if(curr.right != null){
                     int newRightPos = 2*(pos-1) + 2; // Predicted position of this node in a complete tree
-                    q.offer(new Pair(curr.right , newRightPos));
+                    q.offer(curr.right);
+                    posQ.add(newRightPos);
                     list.add(newRightPos);
                 }
             }
